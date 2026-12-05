@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Habit Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>Habit Tracker</h1>
+  <p class="subtitle">Small steps, every day</p>
+</header>
+
+<section class="stats" id="statsBar">
+  <div class="stat">
+    <span class="stat-number" id="statHabits">0</span>
+    <span class="stat-label">Habits</span>
+  </div>
+  <div class="stat">
+    <span class="stat-number" id="statToday">0%</span>
+    <span class="stat-label">Done today</span>
+  </div>
+  <div class="stat">
+    <span class="stat-number" id="statWeek">0%</span>
+    <span class="stat-label">This week</span>
+  </div>
+  <div class="stat">
+    <span class="stat-number" id="statBest">0</span>
+    <span class="stat-label">Best streak</span>
+  </div>
+</section>
+
+<section class="add-habit">
+  <input type="text" id="habitName" placeholder="New habit, e.g. Read 20 pages" maxlength="60">
+  <div class="color-picker" id="colorPicker"></div>
+  <button id="addHabitBtn" class="btn-primary" type="button">+ Add Habit</button>
+</section>
+
+<main id="habitList" class="habit-list"></main>
+
+<p class="hint">Click a day square to check it off. Streaks count consecutive days ending today. Everything is saved in your browser (localStorage).</p>
+
+<script src="app.js"></script>
+</body>
+</html>
